@@ -1,0 +1,12 @@
+{
+  "name": "waos-ptg",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "parse:army-points": "node scripts/parse-army-points.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}
