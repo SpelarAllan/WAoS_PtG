@@ -716,7 +716,7 @@ h2 em {
   border-bottom: 1px solid var(--line);
   display: grid;
   gap: 16px;
-  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-columns: minmax(0, 1fr) auto auto auto;
   padding: 15px 3px;
 }
 
@@ -731,9 +731,43 @@ h2 em {
   font-size: 12px;
 }
 
+.roster-unit-name-input {
+  background: #111412;
+  border: 1px solid rgba(238, 236, 228, 0.22);
+  border-radius: 0;
+  color: var(--paper);
+  font: inherit;
+  font-size: 11px;
+  min-height: 36px;
+  padding: 0 10px;
+  width: 100%;
+}
+
+.roster-unit-name-input:focus {
+  border-color: var(--gold-light);
+  outline: 2px solid rgba(223, 197, 142, 0.22);
+  outline-offset: 1px;
+}
+
 .roster-unit-context {
   color: #999991;
   font-size: 9px;
+}
+
+.roster-general {
+  align-items: center;
+  color: #999991;
+  display: flex;
+  font-size: 10px;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.roster-general input {
+  accent-color: var(--gold-light);
+  height: 16px;
+  margin: 0;
+  width: 16px;
 }
 
 .roster-unit-points {
@@ -844,8 +878,19 @@ h2 em {
     grid-template-columns: minmax(0, 1fr) auto;
   }
 
+  .roster-unit-details,
+  .roster-unit-points {
+    grid-row: 1;
+  }
+
+  .roster-general {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
   .remove-unit-button {
     grid-column: 2;
+    grid-row: 2;
   }
 
   .site-nav .nav-cta {
