@@ -1,0 +1,4104 @@
+[
+  {
+    "army": "CITIES OF SIGMAR",
+    "models": [
+      {
+        "name": "Alchemite Warforger",
+        "points": 140
+      },
+      {
+        "name": "Amethyst Knellmage",
+        "points": 110
+      },
+      {
+        "name": "Aqshian Pyrocaster",
+        "points": 100
+      },
+      {
+        "name": "Assassin",
+        "points": 150
+      },
+      {
+        "name": "Battlemage",
+        "points": 100
+      },
+      {
+        "name": "Battlemage on Celestial Hurricanum",
+        "points": 230
+      },
+      {
+        "name": "Battlemage on Griffon",
+        "points": 260
+      },
+      {
+        "name": "Battlemage on Luminark of Hysh",
+        "points": 280
+      },
+      {
+        "name": "Black Ark Fleetmaster",
+        "points": 90
+      },
+      {
+        "name": "Callis and Toll",
+        "points": 240
+      },
+      {
+        "name": "Cannonade Cogfort",
+        "points": 530
+      },
+      {
+        "name": "Cogsmith",
+        "points": 110
+      },
+      {
+        "name": "Conqueror Cogfort",
+        "points": 420
+      },
+      {
+        "name": "Dreadlord on Black Dragon",
+        "points": 260
+      },
+      {
+        "name": "Erasmus Zonn, the Enlightened One",
+        "points": 160
+      },
+      {
+        "name": "Freeguild Cavalier-Marshal",
+        "points": 130
+      },
+      {
+        "name": "Freeguild Marshal and Relic Envoy",
+        "points": 100
+      },
+      {
+        "name": "Freeguild Marshal on Griffon",
+        "points": 230
+      },
+      {
+        "name": "Fusil-Major on Ogor Warhulk",
+        "points": 160
+      },
+      {
+        "name": "Galen and Doralia ven Denst",
+        "points": 140
+      },
+      {
+        "name": "Immolator Cogfort",
+        "points": 510,
+        "context": "The Iron March"
+      },
+      {
+        "name": "Jorvan Kreel, Heir of the Kraken",
+        "points": 120
+      },
+      {
+        "name": "Linebreaker Cogfort",
+        "points": 450,
+        "context": "The Iron March"
+      },
+      {
+        "name": "Mallus Forgepriest",
+        "points": 130
+      },
+      {
+        "name": "Pontifex Zenestra, Matriarch of the Great Wheel",
+        "points": 170
+      },
+      {
+        "name": "Runelord",
+        "points": 130
+      },
+      {
+        "name": "Sorceress",
+        "points": 130
+      },
+      {
+        "name": "Sorceress on Black Dragon",
+        "points": 280
+      },
+      {
+        "name": "Steam Tank Commander",
+        "points": 250
+      },
+      {
+        "name": "Tahlia Vedra, Lioness of the Parch",
+        "points": 340
+      },
+      {
+        "name": "Warden King",
+        "points": 120
+      },
+      {
+        "name": "Pontifex Zenestra, Matriarch of the Great Wheel",
+        "points": 160,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Alchemite Warforger",
+        "points": 90,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Black Ark Corsairs",
+        "points": 120
+      },
+      {
+        "name": "Black Guard",
+        "points": 130
+      },
+      {
+        "name": "Bleakswords",
+        "points": 100
+      },
+      {
+        "name": "Celestial Hurricanum",
+        "points": 170
+      },
+      {
+        "name": "Dark Riders",
+        "points": 170
+      },
+      {
+        "name": "Darkshards",
+        "points": 150
+      },
+      {
+        "name": "Auric Hearthguard",
+        "points": 130,
+        "context": "Allies of the Free Cities"
+      },
+      {
+        "name": "Vanari Auralan Sentinels",
+        "points": 140,
+        "context": "Allies of the Free Cities"
+      },
+      {
+        "name": "Vanari Auralan Wardens",
+        "points": 120,
+        "context": "Allies of the Free Cities"
+      },
+      {
+        "name": "Vulkyn Flameseekers",
+        "points": 160,
+        "context": "Allies of the Free Cities"
+      },
+      {
+        "name": "Drakespawn Chariot",
+        "points": 110
+      },
+      {
+        "name": "Drakespawn Knights",
+        "points": 190
+      },
+      {
+        "name": "Dreadspears",
+        "points": 110
+      },
+      {
+        "name": "Executioners",
+        "points": 150
+      },
+      {
+        "name": "Flagellants",
+        "points": 80
+      },
+      {
+        "name": "Freeguild Cavaliers",
+        "points": 180
+      },
+      {
+        "name": "Freeguild Command Corps Adjutants",
+        "points": 200
+      },
+      {
+        "name": "Freeguild Command Corps Auxiliaries",
+        "points": 0
+      },
+      {
+        "name": "Freeguild Command Corps Whisperblade",
+        "points": 0
+      },
+      {
+        "name": "Freeguild Fusiliers",
+        "points": 120
+      },
+      {
+        "name": "Freeguild Gallants",
+        "points": 110
+      },
+      {
+        "name": "Freeguild Grenadiers",
+        "points": 140
+      },
+      {
+        "name": "Freeguild Steelhelms",
+        "points": 110
+      },
+      {
+        "name": "Gate Gargants",
+        "points": 320
+      },
+      {
+        "name": "Gyrobomber",
+        "points": 120
+      },
+      {
+        "name": "Gyrocopter",
+        "points": 120
+      },
+      {
+        "name": "Hammerers",
+        "points": 170
+      },
+      {
+        "name": "Ironbreakers",
+        "points": 120
+      },
+      {
+        "name": "Irondrakes",
+        "points": 140
+      },
+      {
+        "name": "Ironweld Great Cannon",
+        "points": 140
+      },
+      {
+        "name": "Kharibdyss",
+        "points": 150
+      },
+      {
+        "name": "Longbeards",
+        "points": 130
+      },
+      {
+        "name": "Luminark of Hysh",
+        "points": 230
+      },
+      {
+        "name": "Scourgerunner Chariot",
+        "points": 110
+      },
+      {
+        "name": "Steam Tank",
+        "points": 240
+      },
+      {
+        "name": "Toll’s Companions",
+        "points": 0
+      },
+      {
+        "name": "War Hydra",
+        "points": 170
+      },
+      {
+        "name": "Wildercorps Hunters",
+        "points": 120
+      }
+    ]
+  },
+  {
+    "army": "DAUGHTERS OF KHAINE",
+    "models": [
+      {
+        "name": "Bloodwrack Medusa",
+        "points": 140
+      },
+      {
+        "name": "Bloodwrack Shrine",
+        "points": 270
+      },
+      {
+        "name": "Hag Queen",
+        "points": 120
+      },
+      {
+        "name": "Hag Queen on Cauldron of Blood",
+        "points": 280
+      },
+      {
+        "name": "High Gladiatrix",
+        "points": 120
+      },
+      {
+        "name": "Krethusa the Croneseer",
+        "points": 220
+      },
+      {
+        "name": "Melusai Ironscale",
+        "points": 100
+      },
+      {
+        "name": "Morathi-Khaine",
+        "points": 770
+      },
+      {
+        "name": "The Shadow Queen",
+        "points": 0
+      },
+      {
+        "name": "Slaughter Queen",
+        "points": 130
+      },
+      {
+        "name": "Slaughter Queen on Cauldron of Blood",
+        "points": 300
+      },
+      {
+        "name": "Melusai Ironscale",
+        "points": 150,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Blood Hags",
+        "points": 150
+      },
+      {
+        "name": "Blood Sisters",
+        "points": 170
+      },
+      {
+        "name": "Blood Stalkers",
+        "points": 150
+      },
+      {
+        "name": "Doomfire Warlocks",
+        "points": 150
+      },
+      {
+        "name": "Khainite Shadowstalkers",
+        "points": 130
+      },
+      {
+        "name": "Khinerai Heartrenders",
+        "points": 100
+      },
+      {
+        "name": "Khinerai Lifetakers",
+        "points": 110
+      },
+      {
+        "name": "Sisters of Slaughter",
+        "points": 110
+      },
+      {
+        "name": "Witch Aelves",
+        "points": 120
+      },
+      {
+        "name": "Khainite Shadowstalkers",
+        "points": 120,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "IDONETH DEEPKIN",
+    "models": [
+      {
+        "name": "Akhelian King",
+        "points": 140
+      },
+      {
+        "name": "Akhelian Thrallmaster",
+        "points": 70
+      },
+      {
+        "name": "Eidolon of Mathlann, Aspect of the Sea",
+        "points": 310
+      },
+      {
+        "name": "Eidolon of Mathlann, Aspect of the Storm",
+        "points": 280
+      },
+      {
+        "name": "Ikon of the Storm",
+        "points": 130
+      },
+      {
+        "name": "Ikon of the Sea",
+        "points": 110
+      },
+      {
+        "name": "Isharann Soulrender",
+        "points": 90
+      },
+      {
+        "name": "Isharann Soulscryer",
+        "points": 100
+      },
+      {
+        "name": "Isharann Tidecaster",
+        "points": 100
+      },
+      {
+        "name": "Lotann, Warden of the Soul Ledgers",
+        "points": 90
+      },
+      {
+        "name": "Mathaela, Oracle of the Abyss",
+        "points": 150
+      },
+      {
+        "name": "Volturnos, High King of the Deep",
+        "points": 190
+      },
+      {
+        "name": "Isharann Tidecaster",
+        "points": 120,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Akhelian Allopex",
+        "points": 160
+      },
+      {
+        "name": "Akhelian Ishlaen Guard",
+        "points": 170
+      },
+      {
+        "name": "Akhelian Leviadon",
+        "points": 450
+      },
+      {
+        "name": "Akhelian Morrsarr Guard",
+        "points": 160
+      },
+      {
+        "name": "Namarti Reavers",
+        "points": 110
+      },
+      {
+        "name": "Namarti Thralls",
+        "points": 90
+      },
+      {
+        "name": "Namarti Reavers",
+        "points": 100,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "KHARADRON OVERLORDS",
+    "models": [
+      {
+        "name": "Aether-Khemist",
+        "points": 100
+      },
+      {
+        "name": "Aetheric Navigator",
+        "points": 120
+      },
+      {
+        "name": "Arkanaut Admiral",
+        "points": 130
+      },
+      {
+        "name": "Brokk Grungsson, Lord-Magnate of Barak-Nar",
+        "points": 260
+      },
+      {
+        "name": "Codewright",
+        "points": 80
+      },
+      {
+        "name": "Drekki Flynt",
+        "points": 120
+      },
+      {
+        "name": "Endrinmaster with Dirigible Suit",
+        "points": 140
+      },
+      {
+        "name": "Endrinmaster with Endrinharness",
+        "points": 150
+      },
+      {
+        "name": "Null-Khemist",
+        "points": 120
+      },
+      {
+        "name": "Null-Khemist",
+        "points": 160,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Arkanaut Company",
+        "points": 80
+      },
+      {
+        "name": "Arkanaut Frigate",
+        "points": 280
+      },
+      {
+        "name": "Arkanaut Ironclad",
+        "points": 430
+      },
+      {
+        "name": "Endrinriggers",
+        "points": 90
+      },
+      {
+        "name": "Grundstok Gunhauler",
+        "points": 140
+      },
+      {
+        "name": "Grundstok Thunderers",
+        "points": 130
+      },
+      {
+        "name": "Skywardens",
+        "points": 130
+      },
+      {
+        "name": "Vongrim Harpoon Crew",
+        "points": 120
+      },
+      {
+        "name": "Vongrim Salvagers",
+        "points": 110
+      },
+      {
+        "name": "Endrinriggers",
+        "points": 120,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "KHAZALITE HOLDS",
+    "models": [
+      {
+        "name": "Auric Flamekeeper",
+        "points": 110
+      },
+      {
+        "name": "Auric Runefather",
+        "points": 130
+      },
+      {
+        "name": "Auric Runefather on Magmadroth",
+        "points": 320
+      },
+      {
+        "name": "Auric Runemaster",
+        "points": 160
+      },
+      {
+        "name": "Auric Runesmiter",
+        "points": 110
+      },
+      {
+        "name": "Auric Runesmiter on Magmadroth",
+        "points": 290
+      },
+      {
+        "name": "Auric Runeson",
+        "points": 100
+      },
+      {
+        "name": "Auric Runeson on Magmadroth",
+        "points": 290
+      },
+      {
+        "name": "Battlesmith",
+        "points": 110
+      },
+      {
+        "name": "Doomseeker",
+        "points": 100
+      },
+      {
+        "name": "Gotrek Gurnisson",
+        "points": 220
+      },
+      {
+        "name": "Grimhold Exile",
+        "points": 110
+      },
+      {
+        "name": "Grimwrath Berzerker",
+        "points": 110
+      },
+      {
+        "name": "High Kyng Valankrom",
+        "points": 390
+      },
+      {
+        "name": "Hjulda Drakkblud",
+        "points": 140
+      },
+      {
+        "name": "Ormyr and Ashtongue",
+        "points": 140
+      },
+      {
+        "name": "Runewright",
+        "points": 110
+      },
+      {
+        "name": "Thrynn",
+        "points": 120
+      },
+      {
+        "name": "Thrynn on War Throne",
+        "points": 340
+      },
+      {
+        "name": "Auric Runeson on Magmadroth",
+        "points": 300,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Auric Hearthguard",
+        "points": 110
+      },
+      {
+        "name": "Clangunners with Thrundok Rifles",
+        "points": 140
+      },
+      {
+        "name": "Clangunners with Thrundrin Shotcannons",
+        "points": 130
+      },
+      {
+        "name": "Clanshields",
+        "points": 110
+      },
+      {
+        "name": "Gholems of Gazul",
+        "points": 210
+      },
+      {
+        "name": "Gholems of Valaya",
+        "points": 200
+      },
+      {
+        "name": "Hearthguard Berzerkers",
+        "points": 110
+      },
+      {
+        "name": "Oathkeeper Cannon",
+        "points": 150
+      },
+      {
+        "name": "Stonebreaker Mortar",
+        "points": 140
+      },
+      {
+        "name": "Valayan Guardians with Rune Axes and Shields",
+        "points": 110
+      },
+      {
+        "name": "Valayan Guardians with Runic Halberds",
+        "points": 110
+      },
+      {
+        "name": "Vulkite Berzerkers with Bladed Slingshields",
+        "points": 150
+      },
+      {
+        "name": "Vulkite Berzerkers with Fyresteel Weapons",
+        "points": 130
+      },
+      {
+        "name": "Vulkyn Flameseekers",
+        "points": 160
+      },
+      {
+        "name": "Vulkyn Flameseekers",
+        "points": 190,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "LUMINETH REALM-LORDS",
+    "models": [
+      {
+        "name": "Alarith Stonemage",
+        "points": 110
+      },
+      {
+        "name": "Archmage Teclis and Celennar, Spirit of Hysh",
+        "points": 640
+      },
+      {
+        "name": "Avalenor, the Stoneheart King",
+        "points": 390
+      },
+      {
+        "name": "Ellania and Ellathor, Eclipsian Warsages",
+        "points": 330
+      },
+      {
+        "name": "Hurakan Windmage",
+        "points": 140
+      },
+      {
+        "name": "Lyrior Uthralle, Warden of Ymetrica",
+        "points": 260
+      },
+      {
+        "name": "Scinari Calligrave",
+        "points": 130
+      },
+      {
+        "name": "Scinari Cathallar",
+        "points": 130
+      },
+      {
+        "name": "Scinari Enlightener",
+        "points": 180
+      },
+      {
+        "name": "Scinari Loreseeker",
+        "points": 130
+      },
+      {
+        "name": "Sevireth, Lord of the Seventh Wind",
+        "points": 350
+      },
+      {
+        "name": "The Light of Eltharion",
+        "points": 300
+      },
+      {
+        "name": "Vanari Bannerblade",
+        "points": 130
+      },
+      {
+        "name": "Vanari Lord Regent",
+        "points": 120
+      },
+      {
+        "name": "Vanari Lord Regent on Lightcourser",
+        "points": 130
+      },
+      {
+        "name": "Alarith Stonemage",
+        "points": 140,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Scinari Loreseeker",
+        "points": 140,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Alarith Spirit of the Mountain",
+        "points": 300
+      },
+      {
+        "name": "Alarith Stoneguard",
+        "points": 120
+      },
+      {
+        "name": "Hurakan Spirit of the Wind",
+        "points": 270
+      },
+      {
+        "name": "Hurakan Windchargers",
+        "points": 180
+      },
+      {
+        "name": "Vanari Auralan Sentinels",
+        "points": 150
+      },
+      {
+        "name": "Vanari Auralan Wardens",
+        "points": 120
+      },
+      {
+        "name": "Vanari Bladelords",
+        "points": 140
+      },
+      {
+        "name": "Vanari Dawnriders",
+        "points": 200
+      },
+      {
+        "name": "Vanari Starshard Ballista",
+        "points": 100
+      },
+      {
+        "name": "Ydrilan Riverblades",
+        "points": 150
+      }
+    ]
+  },
+  {
+    "army": "SERAPHON",
+    "models": [
+      {
+        "name": "Lord Kroak",
+        "points": 410
+      },
+      {
+        "name": "Ripperdactyl Chief",
+        "points": 110
+      },
+      {
+        "name": "Saurus Astrolith Bearer",
+        "points": 100
+      },
+      {
+        "name": "Saurus Oldblood",
+        "points": 80
+      },
+      {
+        "name": "Saurus Oldblood on Carnosaur",
+        "points": 210
+      },
+      {
+        "name": "Saurus Scar-Veteran on Aggradon",
+        "points": 140
+      },
+      {
+        "name": "Saurus Scar-Veteran on Carnosaur",
+        "points": 190
+      },
+      {
+        "name": "Skink Oracle on Troglodon",
+        "points": 200
+      },
+      {
+        "name": "Skink Starpriest",
+        "points": 90
+      },
+      {
+        "name": "Skink Starseer",
+        "points": 140
+      },
+      {
+        "name": "Slann Starmaster",
+        "points": 260
+      },
+      {
+        "name": "Stegadon Chief",
+        "points": 160
+      },
+      {
+        "name": "Sunblood Pack",
+        "points": 150
+      },
+      {
+        "name": "Terradon Chief",
+        "points": 100
+      },
+      {
+        "name": "Saurus Scar-Veteran on Aggradon",
+        "points": 130,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Slann Starmaster",
+        "points": 230,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Aggradon Lancers",
+        "points": 200
+      },
+      {
+        "name": "Bastiladon with Ark of Sotek",
+        "points": 230
+      },
+      {
+        "name": "Bastiladon with Solar Engine",
+        "points": 200
+      },
+      {
+        "name": "Engine of the Gods",
+        "points": 150
+      },
+      {
+        "name": "Hunters of Huanchi with Dartpipes",
+        "points": 80
+      },
+      {
+        "name": "Hunters of Huanchi with Starstone Bolas",
+        "points": 90
+      },
+      {
+        "name": "Kroxigor",
+        "points": 200
+      },
+      {
+        "name": "Kroxigor Warspawned",
+        "points": 200
+      },
+      {
+        "name": "Raptadon Chargers",
+        "points": 140
+      },
+      {
+        "name": "Raptadon Hunters",
+        "points": 120
+      },
+      {
+        "name": "Ripperdactyl Riders",
+        "points": 100
+      },
+      {
+        "name": "Ripperdactyl Riders (2 models)",
+        "points": 70
+      },
+      {
+        "name": "Saurus Guard",
+        "points": 110
+      },
+      {
+        "name": "Saurus Warriors",
+        "points": 140
+      },
+      {
+        "name": "Skinks",
+        "points": 70
+      },
+      {
+        "name": "Spawn of Chotec",
+        "points": 100
+      },
+      {
+        "name": "Stegadon",
+        "points": 150
+      },
+      {
+        "name": "Terradon Riders",
+        "points": 90
+      },
+      {
+        "name": "Terradon Riders (2 models)",
+        "points": 70
+      },
+      {
+        "name": "Terrawings",
+        "points": 70
+      }
+    ]
+  },
+  {
+    "army": "STORMCAST ETERNALS",
+    "models": [
+      {
+        "name": "Celestant-Prime, Hammer of Sigmar",
+        "points": 240
+      },
+      {
+        "name": "Drakesworn Templar",
+        "points": 390
+      },
+      {
+        "name": "Gardus Steel Soul",
+        "points": 160
+      },
+      {
+        "name": "Ionus Cryptborn, Warden of Lost Souls",
+        "points": 340
+      },
+      {
+        "name": "Iridan the Witness",
+        "points": 260
+      },
+      {
+        "name": "Karazai the Scarred",
+        "points": 420
+      },
+      {
+        "name": "Knight-Arcanum",
+        "points": 110
+      },
+      {
+        "name": "Knight-Azyros",
+        "points": 100
+      },
+      {
+        "name": "Knight-Draconis",
+        "points": 200
+      },
+      {
+        "name": "Knight-Judicator with Gryph-hounds",
+        "points": 130
+      },
+      {
+        "name": "Knight-Questor",
+        "points": 100
+      },
+      {
+        "name": "Knight-Relictor",
+        "points": 120
+      },
+      {
+        "name": "Knight-Vexillor",
+        "points": 100
+      },
+      {
+        "name": "Krondys, Son of Dracothion",
+        "points": 480
+      },
+      {
+        "name": "Lorai, Child of the Abyss",
+        "points": 0
+      },
+      {
+        "name": "Lord-Aquilor",
+        "points": 140
+      },
+      {
+        "name": "Lord-Celestant",
+        "points": 100
+      },
+      {
+        "name": "Lord-Celestant on Dracoth",
+        "points": 150
+      },
+      {
+        "name": "Lord-Celestant on Stardrake",
+        "points": 490
+      },
+      {
+        "name": "Lord-Commander Bastian Carthalos",
+        "points": 190
+      },
+      {
+        "name": "Lord-Imperatant",
+        "points": 110
+      },
+      {
+        "name": "Lord-Relictor",
+        "points": 120
+      },
+      {
+        "name": "Lord-Terminos",
+        "points": 140
+      },
+      {
+        "name": "Lord-Veritant",
+        "points": 110
+      },
+      {
+        "name": "Lord-Vigilant on Gryph-stalker",
+        "points": 120
+      },
+      {
+        "name": "Lord-Vigilant on Morrgryph",
+        "points": 160
+      },
+      {
+        "name": "Neave Blacktalon",
+        "points": 280
+      },
+      {
+        "name": "Tornus the Redeemed",
+        "points": 140
+      },
+      {
+        "name": "Vandus Hammerhand",
+        "points": 160
+      },
+      {
+        "name": "Yndrasta, the Celestial Spear",
+        "points": 270
+      },
+      {
+        "name": "Iridan the Witness",
+        "points": 320,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Aetherwings",
+        "points": 80
+      },
+      {
+        "name": "Annihilators",
+        "points": 130
+      },
+      {
+        "name": "Annihilators with Meteoric Grandhammers",
+        "points": 180
+      },
+      {
+        "name": "Dracothian Guard Concussors",
+        "points": 200
+      },
+      {
+        "name": "Dracothian Guard Concussors (1 model)",
+        "points": 120
+      },
+      {
+        "name": "Dracothian Guard Desolators",
+        "points": 170
+      },
+      {
+        "name": "Dracothian Guard Desolators (1 model)",
+        "points": 100
+      },
+      {
+        "name": "Dracothian Guard Fulminators",
+        "points": 190
+      },
+      {
+        "name": "Dracothian Guard Fulminators (1 model)",
+        "points": 100
+      },
+      {
+        "name": "Dracothian Guard Tempestors",
+        "points": 170
+      },
+      {
+        "name": "Dracothian Guard Tempestors (1 model)",
+        "points": 90
+      },
+      {
+        "name": "Gryph-hounds",
+        "points": 80
+      },
+      {
+        "name": "Liberators",
+        "points": 90
+      },
+      {
+        "name": "Neave’s Companions",
+        "points": 0
+      },
+      {
+        "name": "Praetors",
+        "points": 120
+      },
+      {
+        "name": "Prosecutors",
+        "points": 150
+      },
+      {
+        "name": "Questor Soulsworn",
+        "points": 210
+      },
+      {
+        "name": "Reclusians",
+        "points": 140
+      },
+      {
+        "name": "Stormcoven",
+        "points": 210
+      },
+      {
+        "name": "Stormdrake Guard",
+        "points": 290
+      },
+      {
+        "name": "Stormdrake Guard (1 model)",
+        "points": 150
+      },
+      {
+        "name": "Stormstrike Chariot",
+        "points": 110
+      },
+      {
+        "name": "Stormstrike Palladors",
+        "points": 180
+      },
+      {
+        "name": "Vanguard-Hunters",
+        "points": 110
+      },
+      {
+        "name": "Vanguard-Palladors with Shock Handaxes",
+        "points": 240
+      },
+      {
+        "name": "Vanguard-Palladors with Starstrike Javelins",
+        "points": 260
+      },
+      {
+        "name": "Vanguard-Raptors with Hurricane Crossbows",
+        "points": 110
+      },
+      {
+        "name": "Vanguard-Raptors with Longstrike Crossbows",
+        "points": 200
+      },
+      {
+        "name": "Vanquishers",
+        "points": 90
+      },
+      {
+        "name": "Vigilors",
+        "points": 140
+      },
+      {
+        "name": "Vindictors",
+        "points": 90
+      },
+      {
+        "name": "Stormstrike Palladors",
+        "points": 210,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "SYLVANETH",
+    "models": [
+      {
+        "name": "Alarielle the Everqueen",
+        "points": 620
+      },
+      {
+        "name": "Arch-Revenant",
+        "points": 90
+      },
+      {
+        "name": "Belthanos, First Thorn of Kurnoth",
+        "points": 290
+      },
+      {
+        "name": "Branchwych",
+        "points": 100
+      },
+      {
+        "name": "Drycha Hamadreth",
+        "points": 250
+      },
+      {
+        "name": "Grove Guardian",
+        "points": 200
+      },
+      {
+        "name": "Spirit of Durthu",
+        "points": 320
+      },
+      {
+        "name": "The Lady of Vines",
+        "points": 280
+      },
+      {
+        "name": "Treelord Ancient",
+        "points": 260
+      },
+      {
+        "name": "Warsong Revenant",
+        "points": 190
+      },
+      {
+        "name": "Treelord Ancient",
+        "points": 290,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Dryads",
+        "points": 100
+      },
+      {
+        "name": "Gossamid Archers",
+        "points": 120
+      },
+      {
+        "name": "Kurnoth Hunters with Greatbows",
+        "points": 190
+      },
+      {
+        "name": "Kurnoth Hunters with Greatswords",
+        "points": 210
+      },
+      {
+        "name": "Kurnoth Hunters with Greatscythes",
+        "points": 200
+      },
+      {
+        "name": "Revenant Seekers",
+        "points": 180
+      },
+      {
+        "name": "Spite-Revenants",
+        "points": 100
+      },
+      {
+        "name": "Spiterider Lancers",
+        "points": 230
+      },
+      {
+        "name": "Tree-Revenants",
+        "points": 110
+      },
+      {
+        "name": "Treelord",
+        "points": 200
+      },
+      {
+        "name": "The Twistweald",
+        "points": 160
+      },
+      {
+        "name": "Kurnoth Hunters with Greatswords",
+        "points": 220,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "BLADES OF KHORNE",
+    "models": [
+      {
+        "name": "Bloodmaster, Herald of Khorne",
+        "points": 120
+      },
+      {
+        "name": "Bloodsecrator",
+        "points": 110
+      },
+      {
+        "name": "Bloodstoker",
+        "points": 100
+      },
+      {
+        "name": "Bloodthirster of Insensate Rage",
+        "points": 410
+      },
+      {
+        "name": "Bloodthirster of Unfettered Fury",
+        "points": 390
+      },
+      {
+        "name": "Deathbringer",
+        "points": 110
+      },
+      {
+        "name": "Herald of Khorne on Blood Throne",
+        "points": 150
+      },
+      {
+        "name": "Karanak",
+        "points": 110
+      },
+      {
+        "name": "Mighty Lord of Khorne",
+        "points": 110
+      },
+      {
+        "name": "Realmgore Ritualist",
+        "points": 110
+      },
+      {
+        "name": "Skarbrand",
+        "points": 430
+      },
+      {
+        "name": "Skullgrinder",
+        "points": 100
+      },
+      {
+        "name": "Skulltaker",
+        "points": 120
+      },
+      {
+        "name": "Slaughterpriest",
+        "points": 120
+      },
+      {
+        "name": "Wrath of Khorne Bloodthirster",
+        "points": 400
+      },
+      {
+        "name": "Blood Warriors",
+        "points": 180
+      },
+      {
+        "name": "Bloodcrushers",
+        "points": 130
+      },
+      {
+        "name": "Bloodletters",
+        "points": 150
+      },
+      {
+        "name": "Bloodreavers",
+        "points": 80
+      },
+      {
+        "name": "Claws of Karanak",
+        "points": 100
+      },
+      {
+        "name": "Flesh Hounds",
+        "points": 100
+      },
+      {
+        "name": "Khorgorath",
+        "points": 120
+      },
+      {
+        "name": "Mighty Skullcrushers",
+        "points": 200
+      },
+      {
+        "name": "Skull Cannon",
+        "points": 120
+      },
+      {
+        "name": "Skullreapers",
+        "points": 170
+      },
+      {
+        "name": "Wrathmongers",
+        "points": 130
+      },
+      {
+        "name": "Blood Warriors",
+        "points": 190,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Bloodletters",
+        "points": 140,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "DISCIPLES OF TZEENTCH",
+    "models": [
+      {
+        "name": "Changecaster, Herald of Tzeentch",
+        "points": 130
+      },
+      {
+        "name": "Curseling, Eye of Tzeentch",
+        "points": 170
+      },
+      {
+        "name": "Fatemaster",
+        "points": 150
+      },
+      {
+        "name": "Fateskimmer, Herald of Tzeentch on Burning Chariot",
+        "points": 150
+      },
+      {
+        "name": "Gaunt Summoner",
+        "points": 160
+      },
+      {
+        "name": "Gaunt Summoner on Disc of Tzeentch",
+        "points": 190
+      },
+      {
+        "name": "Kairos Fateweaver",
+        "points": 400
+      },
+      {
+        "name": "Lord of Change",
+        "points": 380
+      },
+      {
+        "name": "Magister",
+        "points": 140
+      },
+      {
+        "name": "Magister on Disc of Tzeentch",
+        "points": 150
+      },
+      {
+        "name": "Ogroid Thaumaturge",
+        "points": 120
+      },
+      {
+        "name": "The Changeling",
+        "points": 140
+      },
+      {
+        "name": "Tzaangor Shaman",
+        "points": 130
+      },
+      {
+        "name": "Ogroid Thaumaturge",
+        "points": 140,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Blue Horrors and Brimstone Horrors",
+        "points": 120
+      },
+      {
+        "name": "Burning Chariot of Tzeentch",
+        "points": 130
+      },
+      {
+        "name": "Chaos Spawn of Tzeentch",
+        "points": 60
+      },
+      {
+        "name": "Exalted Flamer of Tzeentch",
+        "points": 110
+      },
+      {
+        "name": "Flamers of Tzeentch",
+        "points": 130
+      },
+      {
+        "name": "Jade Obelisk",
+        "points": 100
+      },
+      {
+        "name": "Kairic Acolytes",
+        "points": 90
+      },
+      {
+        "name": "Pink Horrors",
+        "points": 170
+      },
+      {
+        "name": "Screamers of Tzeentch",
+        "points": 80
+      },
+      {
+        "name": "Tzaangor Enlightened",
+        "points": 200
+      },
+      {
+        "name": "Tzaangor Enlightened on Foot",
+        "points": 110
+      },
+      {
+        "name": "Tzaangor Skyfires",
+        "points": 160
+      },
+      {
+        "name": "Tzaangors",
+        "points": 170
+      },
+      {
+        "name": "Screamers of Tzeentch",
+        "points": 120,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "HEDONITES OF SLAANESH",
+    "models": [
+      {
+        "name": "Bladebringer, Herald on Exalted Chariot",
+        "points": 130
+      },
+      {
+        "name": "Contorted Epitome",
+        "points": 150
+      },
+      {
+        "name": "Dexcessa, the Talon of Slaanesh",
+        "points": 260
+      },
+      {
+        "name": "Glutos Orscollion, Lord of Gluttony",
+        "points": 460
+      },
+      {
+        "name": "Infernal Enrapturess, Herald of Slaanesh",
+        "points": 100
+      },
+      {
+        "name": "Keeper of Secrets",
+        "points": 410
+      },
+      {
+        "name": "Lord of Hubris",
+        "points": 110
+      },
+      {
+        "name": "Lord of Hysteria",
+        "points": 140
+      },
+      {
+        "name": "Lord of Pain",
+        "points": 110
+      },
+      {
+        "name": "Shalaxi Helbane",
+        "points": 410
+      },
+      {
+        "name": "Shardspeaker of Slaanesh",
+        "points": 120
+      },
+      {
+        "name": "Sigvald, Prince of Slaanesh",
+        "points": 240
+      },
+      {
+        "name": "Syll’Esske, the Vengeful Allegiance",
+        "points": 240
+      },
+      {
+        "name": "Synessa, the Voice of Slaanesh",
+        "points": 220
+      },
+      {
+        "name": "The Masque",
+        "points": 140
+      },
+      {
+        "name": "Thricefold Discord",
+        "points": 190
+      },
+      {
+        "name": "Infernal Enrapturess",
+        "points": 80,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Blissbarb Archers",
+        "points": 140
+      },
+      {
+        "name": "Blissbarb Seekers",
+        "points": 160
+      },
+      {
+        "name": "Daemonettes",
+        "points": 100
+      },
+      {
+        "name": "Fiends",
+        "points": 150
+      },
+      {
+        "name": "Hellflayer",
+        "points": 130
+      },
+      {
+        "name": "Hellstriders",
+        "points": 150
+      },
+      {
+        "name": "Myrmidesh Painbringers",
+        "points": 130
+      },
+      {
+        "name": "Seeker Chariot",
+        "points": 80
+      },
+      {
+        "name": "Seekers",
+        "points": 130
+      },
+      {
+        "name": "Slaangor Fiendbloods",
+        "points": 140
+      },
+      {
+        "name": "Slickblade Seekers",
+        "points": 170
+      },
+      {
+        "name": "Symbaresh Twinsouls",
+        "points": 120
+      },
+      {
+        "name": "Blissbarb Seekers",
+        "points": 150,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "HELSMITHS OF HASHUT",
+    "models": [
+      {
+        "name": "Ashen Elder",
+        "points": 120
+      },
+      {
+        "name": "Daemonsmith",
+        "points": 80
+      },
+      {
+        "name": "Daemonsmith on Infernal Taurus",
+        "points": 270
+      },
+      {
+        "name": "Urak Taar, the First Daemonsmith",
+        "points": 340
+      },
+      {
+        "name": "War Despot",
+        "points": 80
+      },
+      {
+        "name": "Daemonsmith on Infernal Taurus",
+        "points": 350,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Anointed Sentinels",
+        "points": 130
+      },
+      {
+        "name": "Bull Centaurs",
+        "points": 190
+      },
+      {
+        "name": "Deathshrieker Rocket Battery",
+        "points": 140
+      },
+      {
+        "name": "Dominator Engine with Bane Maces",
+        "points": 140
+      },
+      {
+        "name": "Dominator Engine with Immolation Cannons",
+        "points": 150
+      },
+      {
+        "name": "Hobgrot Vandalz",
+        "points": 70
+      },
+      {
+        "name": "Infernal Cohort with Hashutite Blades",
+        "points": 90
+      },
+      {
+        "name": "Infernal Cohort with Hashutite Spears",
+        "points": 90
+      },
+      {
+        "name": "Infernal Razers with Blunderbusses",
+        "points": 110
+      },
+      {
+        "name": "Infernal Razers with Flamehurlers",
+        "points": 90
+      },
+      {
+        "name": "Tormentor Bombard",
+        "points": 130
+      },
+      {
+        "name": "Anointed Sentinels",
+        "points": 170,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "MAGGOTKIN OF NURGLE",
+    "models": [
+      {
+        "name": "Belga the Cystwitch",
+        "points": 130
+      },
+      {
+        "name": "Bloab Rotspawned",
+        "points": 260
+      },
+      {
+        "name": "Cankerborn",
+        "points": 170
+      },
+      {
+        "name": "Festus the Leechlord",
+        "points": 290
+      },
+      {
+        "name": "Gelgus Pust, the Prince of Sores",
+        "points": 190
+      },
+      {
+        "name": "Great Unclean One",
+        "points": 380
+      },
+      {
+        "name": "Gutrot Spume",
+        "points": 100
+      },
+      {
+        "name": "Harbinger of Decay",
+        "points": 140
+      },
+      {
+        "name": "Horticulous Slimux",
+        "points": 140
+      },
+      {
+        "name": "Lord of Afflictions",
+        "points": 170
+      },
+      {
+        "name": "Lord of Blights",
+        "points": 140
+      },
+      {
+        "name": "Lord of Plagues",
+        "points": 120
+      },
+      {
+        "name": "Morbidex Twiceborn",
+        "points": 230
+      },
+      {
+        "name": "Orghotts Daemonspew",
+        "points": 250
+      },
+      {
+        "name": "Poxbringer, Herald of Nurgle",
+        "points": 90
+      },
+      {
+        "name": "Rotbringer Sorcerer",
+        "points": 100
+      },
+      {
+        "name": "Rotigus",
+        "points": 420
+      },
+      {
+        "name": "Shaman Foulhoof",
+        "points": 110
+      },
+      {
+        "name": "Sloppity Bilepiper, Herald of Nurgle",
+        "points": 90
+      },
+      {
+        "name": "Spoilpox Scrivener, Herald of Nurgle",
+        "points": 80
+      },
+      {
+        "name": "The Glottkin",
+        "points": 470
+      },
+      {
+        "name": "Beast of Nurgle",
+        "points": 100
+      },
+      {
+        "name": "Nurglings",
+        "points": 100
+      },
+      {
+        "name": "Pestigors",
+        "points": 140
+      },
+      {
+        "name": "Plague Drones",
+        "points": 150
+      },
+      {
+        "name": "Plaguebearers",
+        "points": 130
+      },
+      {
+        "name": "Pox-Wretches",
+        "points": 110
+      },
+      {
+        "name": "Pusgoyle Blightlords",
+        "points": 190
+      },
+      {
+        "name": "Pusgoyle Blightlords (1 model)",
+        "points": 110
+      },
+      {
+        "name": "Putrid Blightkings",
+        "points": 130
+      },
+      {
+        "name": "Rotmire Creed",
+        "points": 110
+      },
+      {
+        "name": "Rotswords",
+        "points": 210
+      },
+      {
+        "name": "Sloven Knights",
+        "points": 180
+      },
+      {
+        "name": "Putrid Blightkings",
+        "points": 140,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Sloven Knights",
+        "points": 180,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "SKAVEN",
+    "models": [
+      {
+        "name": "Arch-Warlock",
+        "points": 140
+      },
+      {
+        "name": "Clawlord",
+        "points": 70
+      },
+      {
+        "name": "Clawlord on Gnaw-beast",
+        "points": 90
+      },
+      {
+        "name": "Deathmaster",
+        "points": 120
+      },
+      {
+        "name": "Deathmaster Crixxit",
+        "points": 150
+      },
+      {
+        "name": "Grey Seer",
+        "points": 110
+      },
+      {
+        "name": "Grey Seer on Screaming Bell",
+        "points": 310
+      },
+      {
+        "name": "Krittok Foulblade",
+        "points": 140
+      },
+      {
+        "name": "Lord Skreech Verminking",
+        "points": 350
+      },
+      {
+        "name": "Master Moulder",
+        "points": 80
+      },
+      {
+        "name": "Plague Priest on Plague Furnace",
+        "points": 350
+      },
+      {
+        "name": "Thanquol on Boneripper",
+        "points": 310
+      },
+      {
+        "name": "Verminlord Corruptor",
+        "points": 260
+      },
+      {
+        "name": "Verminlord Deceiver",
+        "points": 360
+      },
+      {
+        "name": "Verminlord Warbringer",
+        "points": 260
+      },
+      {
+        "name": "Verminlord Warpseer",
+        "points": 300
+      },
+      {
+        "name": "Vizzik Skour, Prophet of the Horned Rat",
+        "points": 340
+      },
+      {
+        "name": "Warlock Bombardier",
+        "points": 90
+      },
+      {
+        "name": "Warlock Engineer",
+        "points": 100
+      },
+      {
+        "name": "Warlock Galvaneer",
+        "points": 120
+      },
+      {
+        "name": "Grey Seer on Screaming Bell",
+        "points": 330,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Verminlord Corruptor",
+        "points": 290,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Acolyte Globadiers",
+        "points": 90
+      },
+      {
+        "name": "Brood Terror",
+        "points": 200
+      },
+      {
+        "name": "Clanrats",
+        "points": 150
+      },
+      {
+        "name": "Doom-Flayers",
+        "points": 100
+      },
+      {
+        "name": "Doomwheel",
+        "points": 100
+      },
+      {
+        "name": "Gutter Runners",
+        "points": 150
+      },
+      {
+        "name": "Hell Pit Abomination",
+        "points": 200
+      },
+      {
+        "name": "Night Runners",
+        "points": 130
+      },
+      {
+        "name": "Plague Monks",
+        "points": 140
+      },
+      {
+        "name": "Plagueclaw",
+        "points": 100
+      },
+      {
+        "name": "Plaguepack",
+        "points": 130
+      },
+      {
+        "name": "Rat Ogors",
+        "points": 130
+      },
+      {
+        "name": "Ratling Guns",
+        "points": 160
+      },
+      {
+        "name": "Ratling Warpblaster",
+        "points": 110
+      },
+      {
+        "name": "Stormfiends",
+        "points": 230
+      },
+      {
+        "name": "Stormvermin",
+        "points": 110
+      },
+      {
+        "name": "Warp-Grinder",
+        "points": 100
+      },
+      {
+        "name": "Warp Lightning Cannon",
+        "points": 120
+      },
+      {
+        "name": "Warpfire Throwers",
+        "points": 120
+      },
+      {
+        "name": "Warplock Jezzails",
+        "points": 120
+      },
+      {
+        "name": "Warpvolt Scourgers",
+        "points": 170
+      }
+    ]
+  },
+  {
+    "army": "SLAVES TO DARKNESS",
+    "models": [
+      {
+        "name": "Abraxia, Spear of the Everchosen",
+        "points": 230
+      },
+      {
+        "name": "Archaon, the Everchosen",
+        "points": 780
+      },
+      {
+        "name": "Be’lakor, the Dark Master",
+        "points": 450
+      },
+      {
+        "name": "Centaurion Marshal",
+        "points": 120
+      },
+      {
+        "name": "Chaos Lord",
+        "points": 100
+      },
+      {
+        "name": "Chaos Lord on Daemonic Mount",
+        "points": 130
+      },
+      {
+        "name": "Chaos Lord on Karkadrak",
+        "points": 180
+      },
+      {
+        "name": "Chaos Sorcerer Lord",
+        "points": 120
+      },
+      {
+        "name": "Daemon Prince",
+        "points": 230
+      },
+      {
+        "name": "Darkoath Chieftain",
+        "points": 80
+      },
+      {
+        "name": "Darkoath Chieftain on Warsteed",
+        "points": 90
+      },
+      {
+        "name": "Darkoath Warqueen",
+        "points": 80
+      },
+      {
+        "name": "Eternus, Blade of the First Prince",
+        "points": 160
+      },
+      {
+        "name": "Exalted Hero of Chaos",
+        "points": 90
+      },
+      {
+        "name": "Gaunt Summoner",
+        "points": 160
+      },
+      {
+        "name": "Gaunt Summoner on Disc of Tzeentch",
+        "points": 190
+      },
+      {
+        "name": "Gunnar Brand",
+        "points": 180
+      },
+      {
+        "name": "Singri Brand",
+        "points": 0
+      },
+      {
+        "name": "Ogroid Myrmidon",
+        "points": 120
+      },
+      {
+        "name": "Chaos Lord on Karkadrak",
+        "points": 200,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Chaos Chariot",
+        "points": 90
+      },
+      {
+        "name": "Chaos Chosen",
+        "points": 250
+      },
+      {
+        "name": "Chaos Furies",
+        "points": 100
+      },
+      {
+        "name": "Chaos Knights",
+        "points": 240
+      },
+      {
+        "name": "Chaos Legionnaires",
+        "points": 80
+      },
+      {
+        "name": "Chaos Spawn",
+        "points": 60
+      },
+      {
+        "name": "Chaos Warriors",
+        "points": 180
+      },
+      {
+        "name": "Darkoath Fellriders",
+        "points": 130
+      },
+      {
+        "name": "Darkoath Marauders",
+        "points": 80
+      },
+      {
+        "name": "Darkoath Savagers",
+        "points": 90
+      },
+      {
+        "name": "Darkoath Wilderfiend",
+        "points": 120
+      },
+      {
+        "name": "Fomoroid Crusher",
+        "points": 100
+      },
+      {
+        "name": "Gorebeast Chariot",
+        "points": 100
+      },
+      {
+        "name": "Legion of the First Prince Beasts of Nurgle",
+        "points": 120
+      },
+      {
+        "name": "Legion of the First Prince Bloodcrushers",
+        "points": 150
+      },
+      {
+        "name": "Legion of the First Prince Bloodletters",
+        "points": 170
+      },
+      {
+        "name": "Legion of the First Prince Fiends",
+        "points": 140
+      },
+      {
+        "name": "Legion of the First Prince Flamers of Tzeentch",
+        "points": 120
+      },
+      {
+        "name": "Legion of the First Prince Hellflayer",
+        "points": 130
+      },
+      {
+        "name": "Legion of the First Prince Plaguebearers",
+        "points": 140
+      },
+      {
+        "name": "Legion of the First Prince Screamers of Tzeentch",
+        "points": 70
+      },
+      {
+        "name": "Mindstealer Sphiranx",
+        "points": 140
+      },
+      {
+        "name": "Mutalith Vortex Beast",
+        "points": 150
+      },
+      {
+        "name": "Ogroid Theridons",
+        "points": 150
+      },
+      {
+        "name": "Raptoryx",
+        "points": 100
+      },
+      {
+        "name": "Slaughterbrute",
+        "points": 170
+      },
+      {
+        "name": "The Oathsworn Kin",
+        "points": 0
+      },
+      {
+        "name": "Varanguard",
+        "points": 290
+      },
+      {
+        "name": "Chaos Warriors",
+        "points": 200,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "FLESH-EATER COURTS",
+    "models": [
+      {
+        "name": "Abhorrant Archregent",
+        "points": 120
+      },
+      {
+        "name": "Abhorrant Cardinal",
+        "points": 130
+      },
+      {
+        "name": "Abhorrant Ghoul King",
+        "points": 100
+      },
+      {
+        "name": "Abhorrant Ghoul King on Royal Terrorgheist",
+        "points": 400
+      },
+      {
+        "name": "Abhorrant Ghoul King on Royal Zombie Dragon",
+        "points": 400
+      },
+      {
+        "name": "Abhorrant Gorewarden",
+        "points": 140
+      },
+      {
+        "name": "Crypt Haunter Courtier",
+        "points": 120
+      },
+      {
+        "name": "Crypt Infernal Courtier",
+        "points": 140
+      },
+      {
+        "name": "Grand Justice Gormayne",
+        "points": 110
+      },
+      {
+        "name": "High Falconer Felgryn",
+        "points": 120
+      },
+      {
+        "name": "Marrowscroll Herald",
+        "points": 90
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "points": 750
+      },
+      {
+        "name": "Royal Decapitator",
+        "points": 100
+      },
+      {
+        "name": "Ushoran, Mortarch of Delusion",
+        "points": 450
+      },
+      {
+        "name": "Royal Decapitator",
+        "points": 100,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Crypt Flayers",
+        "points": 140
+      },
+      {
+        "name": "Crypt Flayers (2 models)",
+        "points": 90
+      },
+      {
+        "name": "Crypt Ghouls",
+        "points": 140
+      },
+      {
+        "name": "Crypt Horrors",
+        "points": 150
+      },
+      {
+        "name": "Crypt Horrors (2 models)",
+        "points": 100
+      },
+      {
+        "name": "Cryptguard",
+        "points": 120
+      },
+      {
+        "name": "Morbheg Knights",
+        "points": 150
+      },
+      {
+        "name": "Royal Beastflayers",
+        "points": 120
+      },
+      {
+        "name": "Royal Terrorgheist",
+        "points": 240
+      },
+      {
+        "name": "Royal Zombie Dragon",
+        "points": 260
+      },
+      {
+        "name": "Varghulf Courtier",
+        "points": 100
+      },
+      {
+        "name": "Varghulf Courtier",
+        "points": 110,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "NIGHTHAUNT",
+    "models": [
+      {
+        "name": "Awlrach the Drowner",
+        "points": 110
+      },
+      {
+        "name": "Guardian of Souls",
+        "points": 100
+      },
+      {
+        "name": "Knight of Shrouds",
+        "points": 100
+      },
+      {
+        "name": "Knight of Shrouds on Ethereal Steed",
+        "points": 160
+      },
+      {
+        "name": "Krulghast Cruciator",
+        "points": 150
+      },
+      {
+        "name": "Kurdoss Valentian, the Craven King",
+        "points": 160
+      },
+      {
+        "name": "Lady Olynder, Mortarch of Grief",
+        "points": 320
+      },
+      {
+        "name": "Lord Executioner",
+        "points": 160
+      },
+      {
+        "name": "Lord Vitriolic",
+        "points": 120
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "points": 750
+      },
+      {
+        "name": "Reikenor the Grimhailer",
+        "points": 180
+      },
+      {
+        "name": "Scriptor Mortis",
+        "points": 90
+      },
+      {
+        "name": "Spirit Torment",
+        "points": 100
+      },
+      {
+        "name": "Black Coach",
+        "points": 200
+      },
+      {
+        "name": "Bladegheist Revenants",
+        "points": 200
+      },
+      {
+        "name": "Chainghasts",
+        "points": 90
+      },
+      {
+        "name": "Chainrasps",
+        "points": 100
+      },
+      {
+        "name": "Craventhrone Guard",
+        "points": 100
+      },
+      {
+        "name": "Dreadblade Harrows",
+        "points": 120
+      },
+      {
+        "name": "Dreadscythe Harridans",
+        "points": 190
+      },
+      {
+        "name": "Grimghast Reapers",
+        "points": 190
+      },
+      {
+        "name": "Hexwraiths",
+        "points": 150
+      },
+      {
+        "name": "Myrmourn Banshees",
+        "points": 100
+      },
+      {
+        "name": "Pyregheists",
+        "points": 180
+      },
+      {
+        "name": "Spirit Hosts",
+        "points": 110
+      },
+      {
+        "name": "Black Coach",
+        "points": 290,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Spirit Hosts",
+        "points": 100,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "OSSIARCH BONEREAPERS",
+    "models": [
+      {
+        "name": "Arch-Kavalos Zandtos",
+        "points": 220
+      },
+      {
+        "name": "Arkhan the Black, Mortarch of Sacrament",
+        "points": 430
+      },
+      {
+        "name": "Katakros, Mortarch of the Necropolis",
+        "points": 450
+      },
+      {
+        "name": "Liege-Kavalos",
+        "points": 180
+      },
+      {
+        "name": "Liege-Kavalos on War Chariot",
+        "points": 180
+      },
+      {
+        "name": "Liege-Mortek",
+        "points": 120
+      },
+      {
+        "name": "Mortisan Boneshaper",
+        "points": 140
+      },
+      {
+        "name": "Mortisan Ossifector",
+        "points": 110
+      },
+      {
+        "name": "Mortisan Soulmason",
+        "points": 140
+      },
+      {
+        "name": "Mortisan Soulreaper",
+        "points": 110
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "points": 790
+      },
+      {
+        "name": "Vokmortian, Master of the Bone-tithe",
+        "points": 140
+      },
+      {
+        "name": "Vokmortian, Master of the Bone-Tithe",
+        "points": 180,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Gothizzar Harvester",
+        "points": 180
+      },
+      {
+        "name": "Immortis Guard",
+        "points": 150
+      },
+      {
+        "name": "Kavalos Deathriders",
+        "points": 160
+      },
+      {
+        "name": "Kavalos War Chariot",
+        "points": 140
+      },
+      {
+        "name": "Morghast Archai",
+        "points": 240
+      },
+      {
+        "name": "Morghast Harbingers",
+        "points": 230
+      },
+      {
+        "name": "Mortek Crawler",
+        "points": 250
+      },
+      {
+        "name": "Mortek Guard",
+        "points": 100
+      },
+      {
+        "name": "Mortis Reapers",
+        "points": 110
+      },
+      {
+        "name": "Mortek Triaxes",
+        "points": 130
+      },
+      {
+        "name": "Necropolis Stalkers",
+        "points": 120
+      },
+      {
+        "name": "Teratic Cohort",
+        "points": 90
+      },
+      {
+        "name": "Mortis Reapers",
+        "points": 90,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "SOULBLIGHT GRAVELORDS",
+    "models": [
+      {
+        "name": "Belladamma Volga, First of the Vyrkos",
+        "points": 200
+      },
+      {
+        "name": "Blades of the Hollow King",
+        "points": 260
+      },
+      {
+        "name": "Coven Throne",
+        "points": 210
+      },
+      {
+        "name": "Ivya Volga, the Outcast",
+        "points": 100
+      },
+      {
+        "name": "Kritza, the Rat Prince",
+        "points": 70
+      },
+      {
+        "name": "Lady Annika, the Thirsting Blade",
+        "points": 100
+      },
+      {
+        "name": "Lauka Vai, Mother of Nightmares",
+        "points": 200
+      },
+      {
+        "name": "Mannfred von Carstein, Mortarch of Night",
+        "points": 410
+      },
+      {
+        "name": "Mortis Engine",
+        "points": 210
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "points": 750
+      },
+      {
+        "name": "Necromancer",
+        "points": 110
+      },
+      {
+        "name": "Neferata, Mortarch of Blood",
+        "points": 450
+      },
+      {
+        "name": "Prince Vhordrai",
+        "points": 450
+      },
+      {
+        "name": "Radukar the Beast",
+        "points": 250
+      },
+      {
+        "name": "Radukar the Wolf",
+        "points": 130
+      },
+      {
+        "name": "Sekhar, Fang of Nulahmia",
+        "points": 160
+      },
+      {
+        "name": "Vampire Lord",
+        "points": 140
+      },
+      {
+        "name": "Vampire Lord on Nightmare Steed",
+        "points": 170
+      },
+      {
+        "name": "Vengorian Lord",
+        "points": 200
+      },
+      {
+        "name": "Wight King",
+        "points": 80
+      },
+      {
+        "name": "Wight King on Skeletal Steed",
+        "points": 180
+      },
+      {
+        "name": "Wight Lord on Skeletal Steed",
+        "points": 110
+      },
+      {
+        "name": "Vengorian Lord",
+        "points": 310,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Askurgan Trueblades",
+        "points": 150
+      },
+      {
+        "name": "Barrow Guard",
+        "points": 130
+      },
+      {
+        "name": "Barrow Knights",
+        "points": 190
+      },
+      {
+        "name": "Blood Knights",
+        "points": 210
+      },
+      {
+        "name": "Corpse Cart",
+        "points": 70
+      },
+      {
+        "name": "Deadwalker Zombies",
+        "points": 120
+      },
+      {
+        "name": "Deathrattle Skeletons",
+        "points": 90
+      },
+      {
+        "name": "Dire Wolves",
+        "points": 150
+      },
+      {
+        "name": "Fell Bats",
+        "points": 90
+      },
+      {
+        "name": "Revenant Draconith",
+        "points": 170
+      },
+      {
+        "name": "Vargheists",
+        "points": 120
+      },
+      {
+        "name": "Revenant Draconith",
+        "points": 290,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "GLOOMSPITE GITZ",
+    "models": [
+      {
+        "name": "Dankhold Troggboss",
+        "points": 200
+      },
+      {
+        "name": "Droggz Da Sunchompa",
+        "points": 150
+      },
+      {
+        "name": "Frazzlegit Shaman on War-Wheela",
+        "points": 120
+      },
+      {
+        "name": "Fungoid Cave-Shaman",
+        "points": 100
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "points": 580
+      },
+      {
+        "name": "Loonboss",
+        "points": 70
+      },
+      {
+        "name": "Loonboss on Giant Cave Squig",
+        "points": 80
+      },
+      {
+        "name": "Loonboss on Mangler Squigs",
+        "points": 140
+      },
+      {
+        "name": "Rabble-Rowza",
+        "points": 100
+      },
+      {
+        "name": "Skragrott, the Loonking",
+        "points": 200
+      },
+      {
+        "name": "Snarlboss",
+        "points": 100
+      },
+      {
+        "name": "Snarlboss on War-Wheela",
+        "points": 120
+      },
+      {
+        "name": "Squigboss with Gnasha-squig",
+        "points": 120
+      },
+      {
+        "name": "Trugg, the Troggoth King",
+        "points": 340
+      },
+      {
+        "name": "Webspinner Shaman",
+        "points": 100
+      },
+      {
+        "name": "Webspinner Shaman on Arachnarok Spider",
+        "points": 230
+      },
+      {
+        "name": "Arachnarok Spider with Flinger",
+        "points": 210
+      },
+      {
+        "name": "Arachnarok Spider with Spiderfang Warparty",
+        "points": 200
+      },
+      {
+        "name": "Boingrot Bounderz",
+        "points": 120
+      },
+      {
+        "name": "Dankhold Troggoth",
+        "points": 140
+      },
+      {
+        "name": "Doom Diver Catapult",
+        "points": 150
+      },
+      {
+        "name": "Fellwater Troggoths",
+        "points": 160
+      },
+      {
+        "name": "Gobbapalooza",
+        "points": 150
+      },
+      {
+        "name": "Loonsmasha Fanatics",
+        "points": 110
+      },
+      {
+        "name": "Mangler Squigs",
+        "points": 130
+      },
+      {
+        "name": "Moonclan Shootas",
+        "points": 110
+      },
+      {
+        "name": "Moonclan Stabbas",
+        "points": 110
+      },
+      {
+        "name": "Rockgut Troggoths",
+        "points": 170
+      },
+      {
+        "name": "Skitterstrand Arachnarok",
+        "points": 180
+      },
+      {
+        "name": "Snarlfang Riders",
+        "points": 110
+      },
+      {
+        "name": "Snarlpack Cavalry",
+        "points": 100
+      },
+      {
+        "name": "Sneaky Snufflers",
+        "points": 80
+      },
+      {
+        "name": "Spider Riders",
+        "points": 110
+      },
+      {
+        "name": "Sporesplatta Fanatics",
+        "points": 90
+      },
+      {
+        "name": "Squig Herd",
+        "points": 100
+      },
+      {
+        "name": "Squig Hoppers",
+        "points": 150
+      },
+      {
+        "name": "Sunsteala Wheelas",
+        "points": 120
+      },
+      {
+        "name": "Wolfgit Retinue",
+        "points": 70
+      },
+      {
+        "name": "Fellwater Troggoths",
+        "points": 160,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Sunsteala Wheelas",
+        "points": 150,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "IRONJAWZ",
+    "models": [
+      {
+        "name": "Ardboy Big Boss",
+        "points": 90
+      },
+      {
+        "name": "Gordrakk, the Fist of Gork",
+        "points": 320
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "points": 580
+      },
+      {
+        "name": "Megaboss",
+        "points": 120
+      },
+      {
+        "name": "Megaboss on Maw-krusha",
+        "points": 310
+      },
+      {
+        "name": "Tuskboss on Maw-grunta",
+        "points": 270
+      },
+      {
+        "name": "Warchanter",
+        "points": 110
+      },
+      {
+        "name": "Weirdnob Shaman",
+        "points": 110
+      },
+      {
+        "name": "Zoggrok Anvilsmasha",
+        "points": 160
+      },
+      {
+        "name": "Megaboss",
+        "points": 150,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Ardboyz",
+        "points": 160
+      },
+      {
+        "name": "Brute Ragerz",
+        "points": 100
+      },
+      {
+        "name": "Brutes",
+        "points": 160
+      },
+      {
+        "name": "Gore-gruntas",
+        "points": 160
+      },
+      {
+        "name": "Maw-grunta Gougers",
+        "points": 200
+      },
+      {
+        "name": "Maw-grunta with Hakkin’ Krew",
+        "points": 250
+      },
+      {
+        "name": "Weirdbrute Wrekkaz",
+        "points": 90
+      },
+      {
+        "name": "Brutes",
+        "points": 170,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "KRULEBOYZ",
+    "models": [
+      {
+        "name": "Breaka-boss on Mirebrute Troggoth",
+        "points": 180
+      },
+      {
+        "name": "Gobsprakk, the Mouth of Mork",
+        "points": 240
+      },
+      {
+        "name": "Hobgrot Slittaboss",
+        "points": 60
+      },
+      {
+        "name": "Killaboss on Corpse-rippa Vulcha",
+        "points": 240
+      },
+      {
+        "name": "Killaboss on Great Gnashtoof",
+        "points": 130
+      },
+      {
+        "name": "Killaboss with Stab-grot",
+        "points": 70
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "points": 580
+      },
+      {
+        "name": "Murknob with Belcha-banna",
+        "points": 80
+      },
+      {
+        "name": "Snatchaboss on Sludgeraker Beast",
+        "points": 180
+      },
+      {
+        "name": "Swampboss Skumdrekk",
+        "points": 150
+      },
+      {
+        "name": "Swampcalla Shaman with Pot-grot",
+        "points": 120
+      },
+      {
+        "name": "Killaboss on Great Gnashtoof",
+        "points": 150,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Killaboss with Stab-grot",
+        "points": 130,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Beast-skewer Killbow",
+        "points": 130
+      },
+      {
+        "name": "Gutrippaz",
+        "points": 150
+      },
+      {
+        "name": "Hobgrot Slittaz",
+        "points": 70
+      },
+      {
+        "name": "Kruleboyz Monsta-killaz",
+        "points": 140
+      },
+      {
+        "name": "Man-skewer Boltboyz",
+        "points": 100
+      },
+      {
+        "name": "Marshcrawla Sloggoth",
+        "points": 130
+      }
+    ]
+  },
+  {
+    "army": "OGOR MAWTRIBES",
+    "models": [
+      {
+        "name": "Bloodpelt Hunter",
+        "points": 130
+      },
+      {
+        "name": "Butcher",
+        "points": 170
+      },
+      {
+        "name": "Firebelly",
+        "points": 150
+      },
+      {
+        "name": "Frostlord on Stonehorn",
+        "points": 340
+      },
+      {
+        "name": "Frostlord on Thundertusk",
+        "points": 280
+      },
+      {
+        "name": "Grell Firefist",
+        "points": 140
+      },
+      {
+        "name": "Huskard on Stonehorn",
+        "points": 300
+      },
+      {
+        "name": "Huskard on Thundertusk",
+        "points": 280
+      },
+      {
+        "name": "Icebrow Hunter",
+        "points": 130
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "points": 580
+      },
+      {
+        "name": "Mantrapper",
+        "points": 130
+      },
+      {
+        "name": "Morga the Mighty, Overtyrant",
+        "points": 420
+      },
+      {
+        "name": "Redd the Maw, High Slaughtermaster",
+        "points": 420
+      },
+      {
+        "name": "Slaughtermaster",
+        "points": 160
+      },
+      {
+        "name": "Tyrant",
+        "points": 150
+      },
+      {
+        "name": "Tyrant on Glutthorn",
+        "points": 390
+      },
+      {
+        "name": "Frostlord on Thundertusk",
+        "points": 280,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Huskard on Thundertusk",
+        "points": 260,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Cleavers",
+        "points": 220
+      },
+      {
+        "name": "Frost Sabres",
+        "points": 70
+      },
+      {
+        "name": "Gluttons",
+        "points": 210
+      },
+      {
+        "name": "Gnoblar Scraplauncher",
+        "points": 160
+      },
+      {
+        "name": "Gnoblars",
+        "points": 130
+      },
+      {
+        "name": "Gorger Mawpack",
+        "points": 240
+      },
+      {
+        "name": "Gutseers",
+        "points": 200
+      },
+      {
+        "name": "Hunters with Sabrefangs",
+        "points": 170
+      },
+      {
+        "name": "Icefall Yhetees",
+        "points": 120
+      },
+      {
+        "name": "Ironblaster",
+        "points": 180
+      },
+      {
+        "name": "Ironguts",
+        "points": 200
+      },
+      {
+        "name": "Maulbeast Cavalry",
+        "points": 280
+      },
+      {
+        "name": "Maulbeast Raiders",
+        "points": 210
+      },
+      {
+        "name": "Leadbelchers",
+        "points": 140
+      },
+      {
+        "name": "Maneaters",
+        "points": 180
+      },
+      {
+        "name": "Mournfang Pack",
+        "points": 200
+      },
+      {
+        "name": "Stonehorn Beastriders",
+        "points": 280
+      },
+      {
+        "name": "Thundertusk Beastriders",
+        "points": 240
+      }
+    ]
+  },
+  {
+    "army": "SONS OF BEHEMAT",
+    "models": [
+      {
+        "name": "Beast-smasher Mega-Gargant",
+        "points": 380
+      },
+      {
+        "name": "Gatebreaker Mega-Gargant",
+        "points": 400
+      },
+      {
+        "name": "King Brodd",
+        "points": 430
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "points": 580
+      },
+      {
+        "name": "Kraken-eater Mega-Gargant",
+        "points": 370
+      },
+      {
+        "name": "Ma Maegran, Chooser of the Mighty",
+        "points": 370
+      },
+      {
+        "name": "Warstomper Mega-Gargant",
+        "points": 390
+      },
+      {
+        "name": "Gatebreaker Mega-Gargant",
+        "points": 400,
+        "context": "Scourge of Aqshy"
+      },
+      {
+        "name": "Ancient Ghyrochs",
+        "points": 0
+      },
+      {
+        "name": "Boss-stompers",
+        "points": 370
+      },
+      {
+        "name": "Mancrusher Gargant",
+        "points": 140
+      },
+      {
+        "name": "Rock-hurlers",
+        "points": 380
+      },
+      {
+        "name": "Mancrusher Gargant",
+        "points": 150,
+        "context": "Scourge of Aqshy"
+      }
+    ]
+  },
+  {
+    "army": "WARHAMMER LEGENDS – ORDER",
+    "models": [
+      {
+        "name": "Brethren of the Bolt",
+        "points": 100
+      },
+      {
+        "name": "Hexbane’s Hunters",
+        "points": 120
+      },
+      {
+        "name": "Maleneth Witchblade",
+        "points": 170
+      },
+      {
+        "name": "Gryselle’s Arenai",
+        "points": 70
+      },
+      {
+        "name": "The Knives of the Crone",
+        "points": 220
+      },
+      {
+        "name": "Morgwaeth’s Blade-coven",
+        "points": 120
+      },
+      {
+        "name": "The Shadeborn",
+        "points": 80
+      },
+      {
+        "name": "The Chosen Axes",
+        "points": 120
+      },
+      {
+        "name": "Cyreni’s Razors",
+        "points": 120
+      },
+      {
+        "name": "Elathain’s Soulraid",
+        "points": 80
+      },
+      {
+        "name": "Thundrik’s Profiteers",
+        "points": 150
+      },
+      {
+        "name": "Myari’s Purifiers",
+        "points": 130
+      },
+      {
+        "name": "Thyrielle’s Zephyrites",
+        "points": 190
+      },
+      {
+        "name": "The Jaws of Itzl",
+        "points": 120
+      },
+      {
+        "name": "The Starblood Stalkers",
+        "points": 110
+      },
+      {
+        "name": "Kurnoth’s Heralds",
+        "points": 110
+      },
+      {
+        "name": "Skaeth’s Wild Hunt",
+        "points": 90
+      },
+      {
+        "name": "Ylthari’s Guardians",
+        "points": 140
+      },
+      {
+        "name": "Astreia Solbright",
+        "points": 220
+      },
+      {
+        "name": "Aventis Firestrike, Magister of Hammerhal",
+        "points": 310
+      },
+      {
+        "name": "Gavriel Sureheart",
+        "points": 120
+      },
+      {
+        "name": "Knight-Heraldor",
+        "points": 110
+      },
+      {
+        "name": "Knight-Incantor",
+        "points": 140
+      },
+      {
+        "name": "Knight-Venator",
+        "points": 170
+      },
+      {
+        "name": "Knight-Zephyros",
+        "points": 130
+      },
+      {
+        "name": "Lord-Arcanum",
+        "points": 140
+      },
+      {
+        "name": "Lord-Arcanum on Celestial Dracoline",
+        "points": 210
+      },
+      {
+        "name": "Lord-Arcanum on Gryph-charger",
+        "points": 220
+      },
+      {
+        "name": "Lord-Arcanum on Tauralon",
+        "points": 280
+      },
+      {
+        "name": "Lord-Castellant",
+        "points": 150
+      },
+      {
+        "name": "Lord-Exorcist",
+        "points": 150
+      },
+      {
+        "name": "Lord-Ordinator",
+        "points": 100
+      },
+      {
+        "name": "Castigators",
+        "points": 110
+      },
+      {
+        "name": "Celestar Ballista",
+        "points": 120
+      },
+      {
+        "name": "Decimators",
+        "points": 240
+      },
+      {
+        "name": "Domitan’s Stormcoven",
+        "points": 210
+      },
+      {
+        "name": "Evocators",
+        "points": 180
+      },
+      {
+        "name": "Evocators on Celestial Dracolines",
+        "points": 240
+      },
+      {
+        "name": "Judicators with Boltstorm Crossbows",
+        "points": 160
+      },
+      {
+        "name": "Judicators with Skybolt Bows",
+        "points": 140
+      },
+      {
+        "name": "Protectors",
+        "points": 220
+      },
+      {
+        "name": "Retributors",
+        "points": 170
+      },
+      {
+        "name": "Sequitors",
+        "points": 120
+      },
+      {
+        "name": "Steelheart’s Champions",
+        "points": 110
+      },
+      {
+        "name": "Stormsire’s Cursebreakers",
+        "points": 130
+      },
+      {
+        "name": "The Emberwatch",
+        "points": 140
+      },
+      {
+        "name": "The Farstriders",
+        "points": 100
+      },
+      {
+        "name": "Xandire’s Truthseekers",
+        "points": 130
+      }
+    ]
+  },
+  {
+    "army": "WARHAMMER LEGENDS – CHAOS",
+    "models": [
+      {
+        "name": "Beastlord",
+        "points": 150
+      },
+      {
+        "name": "Doombull",
+        "points": 170
+      },
+      {
+        "name": "Dragon Ogor Shaggoth",
+        "points": 220
+      },
+      {
+        "name": "Great Bray-Shaman",
+        "points": 140
+      },
+      {
+        "name": "Beasts of Chaos Chaos Spawn",
+        "points": 70
+      },
+      {
+        "name": "Bestigors",
+        "points": 220
+      },
+      {
+        "name": "Bullgors",
+        "points": 170
+      },
+      {
+        "name": "Centigors",
+        "points": 170
+      },
+      {
+        "name": "Chaos Gargant",
+        "points": 140
+      },
+      {
+        "name": "Chaos Warhounds",
+        "points": 130
+      },
+      {
+        "name": "Chimera",
+        "points": 200
+      },
+      {
+        "name": "Cockatrice",
+        "points": 150
+      },
+      {
+        "name": "Cygor",
+        "points": 170
+      },
+      {
+        "name": "Dragon Ogors",
+        "points": 200
+      },
+      {
+        "name": "Ghorgon",
+        "points": 180
+      },
+      {
+        "name": "Gors",
+        "points": 100
+      },
+      {
+        "name": "Grashrak’s Despoilers",
+        "points": 100
+      },
+      {
+        "name": "Jabberslythe",
+        "points": 190
+      },
+      {
+        "name": "Razorgor",
+        "points": 70
+      },
+      {
+        "name": "Tuskgor Chariots",
+        "points": 110
+      },
+      {
+        "name": "Ungor Raiders",
+        "points": 90
+      },
+      {
+        "name": "Ungors",
+        "points": 90
+      },
+      {
+        "name": "Scyla Anfingrimm",
+        "points": 130
+      },
+      {
+        "name": "Valkia the Bloody",
+        "points": 180
+      },
+      {
+        "name": "Lord of Khorne on Juggernaut",
+        "points": 200
+      },
+      {
+        "name": "Skarr Bloodwrath",
+        "points": 140
+      },
+      {
+        "name": "Skullmaster, Herald of Khorne",
+        "points": 130
+      },
+      {
+        "name": "Garrek’s Reavers",
+        "points": 70
+      },
+      {
+        "name": "Gorechosen of Dromm",
+        "points": 190
+      },
+      {
+        "name": "Magore’s Fiends",
+        "points": 120
+      },
+      {
+        "name": "Kamandora’s Blades",
+        "points": 90
+      },
+      {
+        "name": "Fatemaster on Disc of Tzeentch",
+        "points": 160
+      },
+      {
+        "name": "Fluxmaster, Herald of Tzeentch on Disc",
+        "points": 180
+      },
+      {
+        "name": "The Blue Scribes",
+        "points": 180
+      },
+      {
+        "name": "Ephilim’s Pandaemonium",
+        "points": 100
+      },
+      {
+        "name": "Eyes of the Nine",
+        "points": 100
+      },
+      {
+        "name": "Bladebringer, Herald on Hellflayer",
+        "points": 140
+      },
+      {
+        "name": "Bladebringer, Herald on Seeker Chariot",
+        "points": 130
+      },
+      {
+        "name": "Viceleader, Herald of Slaanesh",
+        "points": 140
+      },
+      {
+        "name": "Exalted Chariot",
+        "points": 120
+      },
+      {
+        "name": "The Dread Pageant",
+        "points": 110
+      },
+      {
+        "name": "The Thricefold Discord",
+        "points": 130
+      },
+      {
+        "name": "The Blood of the Bull",
+        "points": 120
+      },
+      {
+        "name": "Epidemius, Tallyman of Nurgle",
+        "points": 130
+      },
+      {
+        "name": "Doktor Festus",
+        "points": 100
+      },
+      {
+        "name": "Grandfather’s Gardeners",
+        "points": 110
+      },
+      {
+        "name": "The Wurmspat",
+        "points": 160
+      },
+      {
+        "name": "Plague Priest",
+        "points": 110
+      },
+      {
+        "name": "Plague Censer Bearers",
+        "points": 160
+      },
+      {
+        "name": "Skabbik’s Plaguepack",
+        "points": 100
+      },
+      {
+        "name": "Skittershank’s Clawpack",
+        "points": 100
+      },
+      {
+        "name": "Spiteclaw’s Swarm",
+        "points": 100
+      },
+      {
+        "name": "Zikkit’s Tunnelpack",
+        "points": 110
+      },
+      {
+        "name": "Chaos Lord on Manticore",
+        "points": 260
+      },
+      {
+        "name": "Chaos Sorcerer Lord on Manticore",
+        "points": 280
+      },
+      {
+        "name": "Chaos Warshrine",
+        "points": 250
+      },
+      {
+        "name": "Corvus Cabal",
+        "points": 100
+      },
+      {
+        "name": "Cypher Lords",
+        "points": 100
+      },
+      {
+        "name": "Godsworn Hunt",
+        "points": 110
+      },
+      {
+        "name": "Horns of Hashut",
+        "points": 120
+      },
+      {
+        "name": "Iron Golem",
+        "points": 100
+      },
+      {
+        "name": "Khagra’s Ravagers",
+        "points": 170
+      },
+      {
+        "name": "Scions of the Flame",
+        "points": 120
+      },
+      {
+        "name": "Soul Grinder",
+        "points": 330
+      },
+      {
+        "name": "Spire Tyrants",
+        "points": 110
+      },
+      {
+        "name": "Splintered Fang",
+        "points": 110
+      },
+      {
+        "name": "Tarantulos Brood",
+        "points": 150
+      },
+      {
+        "name": "The Gnarlspirit Pack",
+        "points": 110
+      },
+      {
+        "name": "The Unmade",
+        "points": 110
+      },
+      {
+        "name": "Untamed Beasts",
+        "points": 110
+      }
+    ]
+  },
+  {
+    "army": "WARHAMMER LEGENDS – DEATH",
+    "models": [
+      {
+        "name": "Crypt Ghast Courtier",
+        "points": 80
+      },
+      {
+        "name": "The Grymwatch",
+        "points": 80
+      },
+      {
+        "name": "The Skinnerkin",
+        "points": 80
+      },
+      {
+        "name": "Cairn Wraith",
+        "points": 130
+      },
+      {
+        "name": "Tomb Banshee",
+        "points": 130
+      },
+      {
+        "name": "Glaivewraith Stalkers",
+        "points": 100
+      },
+      {
+        "name": "The Headsmen’s Curse",
+        "points": 150
+      },
+      {
+        "name": "Thorns of the Briar Queen",
+        "points": 140
+      },
+      {
+        "name": "Kainan’s Reapers",
+        "points": 140
+      },
+      {
+        "name": "Thanatek’s Tithe",
+        "points": 90
+      },
+      {
+        "name": "Bloodseeker Palanquin",
+        "points": 220
+      },
+      {
+        "name": "Cado Ezechiar, the Hollow King",
+        "points": 150
+      },
+      {
+        "name": "Gorslav the Gravekeeper",
+        "points": 120
+      },
+      {
+        "name": "Torgillius the Chamberlain",
+        "points": 180
+      },
+      {
+        "name": "Vampire Lord on Zombie Dragon",
+        "points": 400
+      },
+      {
+        "name": "Watch Captain Halgrim",
+        "points": 110
+      },
+      {
+        "name": "The Crimson Court",
+        "points": 210
+      },
+      {
+        "name": "The Exiled Dead",
+        "points": 140
+      },
+      {
+        "name": "The Sepulchral Guard",
+        "points": 110
+      },
+      {
+        "name": "The Sons of Velmorn",
+        "points": 130
+      },
+      {
+        "name": "Zondara’s Gravebreakers",
+        "points": 120
+      },
+      {
+        "name": "Kosargi Nightguard",
+        "points": 110
+      },
+      {
+        "name": "Terrorgheist",
+        "points": 220
+      },
+      {
+        "name": "Vargskyr",
+        "points": 140
+      },
+      {
+        "name": "Vyrkos Blood-born",
+        "points": 150
+      }
+    ]
+  },
+  {
+    "army": "WARHAMMER LEGENDS – DESTRUCTION",
+    "models": [
+      {
+        "name": "Kragnos, the End of Empires",
+        "points": 580
+      },
+      {
+        "name": "Maniak Weirdnob",
+        "points": 160
+      },
+      {
+        "name": "Savage Big Boss",
+        "points": 110
+      },
+      {
+        "name": "Wardokk",
+        "points": 100
+      },
+      {
+        "name": "Wurrgog Prophet",
+        "points": 160
+      },
+      {
+        "name": "Hedkrakka’s Madmob",
+        "points": 100
+      },
+      {
+        "name": "Savage Big Stabbas",
+        "points": 130
+      },
+      {
+        "name": "Savage Boarboy Maniaks",
+        "points": 140
+      },
+      {
+        "name": "Savage Boarboys",
+        "points": 140
+      },
+      {
+        "name": "Savage Orruk Arrowboys",
+        "points": 140
+      },
+      {
+        "name": "Savage Orruk Morboys",
+        "points": 160
+      },
+      {
+        "name": "Savage Orruks",
+        "points": 140
+      },
+      {
+        "name": "Loonboss with Giant Cave Squig",
+        "points": 120
+      },
+      {
+        "name": "Madcap Shaman",
+        "points": 80
+      },
+      {
+        "name": "Mollog",
+        "points": 210
+      },
+      {
+        "name": "Scuttleboss on Gigantic Spider",
+        "points": 160
+      },
+      {
+        "name": "Aleguzzler Gargant",
+        "points": 150
+      },
+      {
+        "name": "Borgit’s Beastgrabbaz",
+        "points": 90
+      },
+      {
+        "name": "Grinkrak’s Looncourt",
+        "points": 100
+      },
+      {
+        "name": "Rippa’s Snarlfangs",
+        "points": 100
+      },
+      {
+        "name": "Zarbag’s Gitz",
+        "points": 130
+      },
+      {
+        "name": "Ironskull’s Boyz",
+        "points": 110
+      },
+      {
+        "name": "Morgok’s Krushas",
+        "points": 110
+      },
+      {
+        "name": "Da Kunnin’ Krew",
+        "points": 120
+      },
+      {
+        "name": "Daggok’s Stab-ladz",
+        "points": 120
+      },
+      {
+        "name": "Gorlok Blackpowder",
+        "points": 120
+      },
+      {
+        "name": "Hrothgorn Mantrapper",
+        "points": 120
+      }
+    ]
+  },
+  {
+    "army": "WARHAMMER LEGENDS – WHITE DWARF",
+    "models": [
+      {
+        "name": "Hamilcar Bear-Eater",
+        "points": 230
+      },
+      {
+        "name": "Grombrindal, the White Dwarf",
+        "points": 360
+      },
+      {
+        "name": "The Grand Necromystic",
+        "points": 320
+      },
+      {
+        "name": "Dakkbad Grotkicker",
+        "points": 400
+      },
+      {
+        "name": "Athol Khul",
+        "points": 150
+      },
+      {
+        "name": "Korghos Khul",
+        "points": 220
+      },
+      {
+        "name": "Khul Ascended",
+        "points": 310
+      },
+      {
+        "name": "Pyrofane Fusil-Major on Ogor Warhulk",
+        "points": 180
+      },
+      {
+        "name": "Raven Priest of Morrda",
+        "points": 140
+      },
+      {
+        "name": "Pyrofane Fusiliers",
+        "points": 120
+      },
+      {
+        "name": "Pyrofane Steelhelms",
+        "points": 100
+      },
+      {
+        "name": "Pyrofane Great Cannon",
+        "points": 130
+      },
+      {
+        "name": "Greycap Fusiliers",
+        "points": 180
+      },
+      {
+        "name": "Spirit of the Hands",
+        "points": 130
+      },
+      {
+        "name": "Lethisian Consecrators",
+        "points": 170
+      }
+    ]
+  }
+]

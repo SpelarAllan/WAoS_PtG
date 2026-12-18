@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111312">
+    <meta name="description" content="Build a Path to Glory army and keep track of its points.">
+    <title>Army Builder — Path to Glory</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="army-builder.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Path to Glory home">
+        <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+        <span>PATH TO <strong>GLORY</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html#features">The chronicles</a>
+        <a class="nav-builder" href="army-builder.html" aria-current="page">Army Builder</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a class="nav-cta" href="index.html#begin">Begin your journey <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="builder-main">
+      <section class="builder-heading" aria-labelledby="builder-title">
+        <p class="eyebrow"><span></span> READY YOUR WARHOST</p>
+        <h1 id="builder-title">Forge your <em>army.</em></h1>
+        <p>Choose your points, muster a faction, and shape your force one unit at a time.</p>
+      </section>
+
+      <section class="builder-panel" aria-label="Army list builder">
+        <div class="builder-controls">
+          <div class="builder-field points-field">
+            <label for="points-limit">Army points</label>
+            <input
+              id="points-limit"
+              name="points-limit"
+              type="number"
+              list="points-options"
+              min="1"
+              step="1"
+              placeholder="Choose or enter points"
+              required
+            >
+            <datalist id="points-options">
+              <option value="750"></option>
+              <option value="1000"></option>
+              <option value="1250"></option>
+              <option value="1500"></option>
+              <option value="1750"></option>
+              <option value="2000"></option>
+            </datalist>
+            <span class="field-hint">Choose a standard size or enter a custom total.</span>
+          </div>
+
+          <div class="builder-field">
+            <label for="army-selector">Army selector</label>
+            <select id="army-selector" name="army" required>
+              <option value="">- No army selected -</option>
+            </select>
+          </div>
+        </div>
+
+        <form id="unit-form" class="unit-form">
+          <div class="builder-field unit-field">
+            <label for="unit-selector">Unit selector</label>
+            <div class="unit-picker">
+              <button class="button button-primary add-unit-button" type="submit" disabled>Add unit <span aria-hidden="true">+</span></button>
+              <select id="unit-selector" name="unit" required disabled>
+                <option value="">- Select a unit -</option>
+              </select>
+            </div>
+          </div>
+        </form>
+
+        <div class="army-summary">
+          <div>
+            <p class="summary-label">ARMY POINTS</p>
+            <p id="points-tracker" class="points-tracker" aria-live="polite" aria-atomic="true">0/—</p>
+          </div>
+          <p id="builder-status" class="builder-status" role="status" aria-live="polite">Choose a points limit and army to begin.</p>
+        </div>
+
+        <section class="roster-section" aria-labelledby="roster-title">
+          <div class="roster-heading">
+            <h2 id="roster-title">Your roster</h2>
+            <span id="unit-count" class="unit-count">0 units</span>
+          </div>
+          <ul id="roster-list" class="roster-list" aria-live="polite">
+            <li class="roster-empty">Your chosen units will appear here.</li>
+          </ul>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="index.html" aria-label="Path to Glory home">
+        <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+        <span>PATH TO <strong>GLORY</strong></span>
+      </a>
+      <p>An independent campaign companion for your tabletop adventures.</p>
+      <span class="footer-mark">FORGED IN THE REALMS <span aria-hidden="true">✦</span></span>
+    </footer>
+  </body>
+</html>
