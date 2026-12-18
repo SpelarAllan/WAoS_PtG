@@ -5,6 +5,20 @@ export function getArmyPointSummary(combinedPoints, selectedPoints) {
   };
 }
 
+export function createRosterEntry(id, model) {
+  return { id, model, customName: "", isGeneral: false };
+}
+
+export function setRosterGeneral(entries, entryId, isGeneral) {
+  for (const entry of entries) {
+    if (entry.id === entryId) {
+      entry.isGeneral = isGeneral;
+    } else if (isGeneral) {
+      entry.isGeneral = false;
+    }
+  }
+}
+
 const pointsInput = typeof document === "undefined" ? null : document.querySelector("#points-limit");
 const armySelector = typeof document === "undefined" ? null : document.querySelector("#army-selector");
 const unitSelector = typeof document === "undefined" ? null : document.querySelector("#unit-selector");
@@ -43,6 +57,8 @@ if (pointsInput && armySelector && unitSelector && addUnitButton && unitForm) {
       emptyState.textContent = "Your chosen units will appear here.";
       rosterList.append(emptyState);
     } else {
+      const generalCheckboxes = new Map();
+
       for (const entry of selectedUnits) {
         const row = document.createElement("li");
         row.className = "roster-item";
@@ -55,6 +71,17 @@ if (pointsInput && armySelector && unitSelector && addUnitButton && unitForm) {
         name.textContent = entry.model.name;
         details.append(name);
 
+        const customName = document.createElement("input");
+        customName.className = "roster-unit-name-input";
+        customName.type = "text";
+        customName.placeholder = "Unit name (optional)";
+        customName.setAttribute("aria-label", `Name for ${entry.model.name}`);
+        customName.value = entry.customName;
+        customName.addEventListener("input", () => {
+          entry.customName = customName.value;
+        });
+        details.append(customName);
+
         if (entry.model.context) {
           const context = document.createElement("span");
           context.className = "roster-unit-context";
@@ -65,6 +92,21 @@ if (pointsInput && armySelector && unitSelector && addUnitButton && unitForm) {
         const points = document.createElement("span");
         points.className = "roster-unit-points";
         points.textContent = `${entry.model.points} pts`;
+
+        const generalLabel = document.createElement("label");
+        generalLabel.className = "roster-general";
+
+        const generalCheckbox = document.createElement("input");
+        generalCheckbox.type = "checkbox";
+        generalCheckbox.checked = entry.isGeneral;
+        generalCheckbox.addEventListener("change", () => {
+          setRosterGeneral(selectedUnits, entry.id, generalCheckbox.checked);
+          for (const [id, checkbox] of generalCheckboxes) {
+            checkbox.checked = selectedUnits.find((unit) => unit.id === id).isGeneral;
+          }
+        });
+        generalCheckboxes.set(entry.id, generalCheckbox);
+        generalLabel.append(generalCheckbox, document.createTextNode("General"));
 
         const removeButton = document.createElement("button");
         removeButton.className = "remove-unit-button";
@@ -78,7 +120,7 @@ if (pointsInput && armySelector && unitSelector && addUnitButton && unitForm) {
           builderStatus.textContent = `${entry.model.name} removed from your roster.`;
         });
 
-        row.append(details, points, removeButton);
+        row.append(details, generalLabel, points, removeButton);
         rosterList.append(row);
       }
     }
@@ -137,7 +179,7 @@ if (pointsInput && armySelector && unitSelector && addUnitButton && unitForm) {
       return;
     }
 
-    selectedUnits.push({ id: nextUnitId, model });
+    selectedUnits.push(createRosterEntry(nextUnitId, model));
     nextUnitId += 1;
     renderRoster();
     unitSelector.value = "";
